@@ -1,0 +1,3 @@
+# Reasons I made this repository
+* The main reason I made this repository was to hold all of my management scripts in one place. The scripts are what allow me to connect to all the computers and manage them from one computer without having 16 terminal windows open. I will eventually include things like the MPI or Message Passing Interface that I used but I'm not that far along in the project yet. Right now we're just trying to make sure that we can run all 16 computers. 
+* To inform others about how Beowulf Clusters work and how they could go off to build one of their own (with slight variation, I don't think that many people reading this have 20 computers that are all exactly the same laying around their house). 
