@@ -1,1 +1,1 @@
-Welcome to the beowulfCluster wiki!
+This is the wiki for the Beowulf Cluster I've been working on during my time as an intern. It will go through the details on the hardware, software, and several hoops I had to jump through to complete this project. 
