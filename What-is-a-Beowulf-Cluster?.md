@@ -1,4 +1,4 @@
-# What is a Beowulf Cluster?
+# Well, what is a Beowulf Cluster?
 I assume that by you looking here, you've searched for something about Beowulf Clusters, if you don't know however, per Wikipedia here is what a Beowulf Cluster is in simple terms.
 > A Beowulf cluster is a computer cluster of what are normally identical, commodity-grade computers networked into a small local area network with libraries and programs installed which allow processing to be shared among them. The result is a high-performance parallel computing cluster from inexpensive personal computer hardware.
 
