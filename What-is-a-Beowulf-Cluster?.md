@@ -7,3 +7,6 @@ I assume that by you looking here, you've searched for something about Beowulf C
 You can also look into parallel computing to help further your knowledge of what this type of process is trying to accomplish. 
 
 This project has taken me about 6 (starting the 12th of December) days to get to the point of things actually working, keep in mind we haven't run any tests yet but I have a way to manage all of the computers at this point. 
+
+## The Knowledge and Research
+Going into this project I already knew a decent amount about clustering, seeing that I tried to make my own RPi cluster at my house. Although the operating system changed the software I used changed, I still have the general knowledge to know how to build a cluster like this. If you are going to try and build your own cluster, be comfortable with working from the commandline, know how networks work, and understand that Google will become your best friend. I'd also recommend looking into how SSH works and how to do things like exchange keys between computers. 
